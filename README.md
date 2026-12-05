@@ -52,7 +52,7 @@ Handles multiple prediction tasks simultaneously including:
 
 # Dataset
 
-The framework uses the official Chicago Crime Dataset:
+The framework uses the official Chicago Crime Dataset :
 
 Dataset: Crimes - 2001 to Present  
 Source: Chicago Police Department  
